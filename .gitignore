@@ -1,0 +1,10 @@
+# Python environment
+.venv/
+__pycache__/
+
+# OSMnx download cache and the per-city files the script makes
+cache/
+cities/
+
+# macOS
+.DS_Store
